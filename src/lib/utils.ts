@@ -62,6 +62,7 @@ export const EXPENSE_CATEGORIES = [
   "Home Rent",
   "Donations",
   "Marriage",
+  "Application Fees",
   "Wife",
   "Other",
 ];
